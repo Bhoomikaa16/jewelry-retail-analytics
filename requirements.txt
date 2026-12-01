@@ -1,7 +1,5 @@
 pandas
 numpy
 scikit-learn
-shap
-mlxtend
 streamlit
-plotlyin
+plotly
